@@ -3,7 +3,10 @@
     "description": "Optional message catalogs, translation, locale preferences and formatting for PAM Native.",
     "type": "pam-native-plugin",
     "license": "Apache-2.0",
-    "homepage": "https://github.com/push-in/pam-native-i18n",
+    "homepage": "https://pamphp.com/native/plugin-catalog/",
+    "support": {
+        "docs": "https://pamphp.com/native/plugin-catalog/"
+    },
     "require": {
         "php": "^8.5",
         "pushinbr/pam-native": "^1.46"

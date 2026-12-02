@@ -13,7 +13,7 @@ No native dependencies, permissions, timers, polling or network requests.
 ![PHP 8.5](https://img.shields.io/badge/php-8.5-777bb4)
 [![License](https://img.shields.io/github/license/push-in/pam-native-i18n?color=1f6feb)](LICENSE)
 
-[Install](#install) · [Quick example](#quick-example) · [Platforms](#platform-support) · [Catalogs](#catalogs-and-plurals) · [Tests](#tests) · [Issues](https://github.com/push-in/pam-native-i18n/issues)
+[Documentation](https://pamphp.com/native/plugin-catalog/) · [Install](#install) · [Quick example](#quick-example) · [Platforms](#platform-support) · [Catalogs](#catalogs-and-plurals) · [Tests](#tests) · [Issues](https://github.com/push-in/pam-native-i18n/issues)
 
 </div>
 
@@ -104,7 +104,7 @@ Or, after installing compatible dependencies, `composer test`. The suite covers 
 <a id="docs"></a>
 ## <picture><img src=".github/assets/icons/book.svg" width="22" height="22" alt=""></picture> Docs
 
-- [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)
+- [PAM Native overview](https://pamphp.com/native/overview/)
 - [Release report (Portuguese)](RELATORIO.md)
 - [Report an issue](https://github.com/push-in/pam-native-i18n/issues)
 
@@ -122,6 +122,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository is one pi
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-native-i18n/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-native-i18n/issues)</sub>
 
 <p align="center"><sub><a href="LICENSE">Apache License 2.0</a> · Made in Brazil by Pushin</sub></p>
