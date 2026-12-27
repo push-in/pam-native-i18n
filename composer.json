@@ -27,5 +27,8 @@
         "pam-native": {
             "plugin": "pam-native.plugin.json"
         }
+    },
+    "require-dev": {
+        "pushinbr/pam-native-plugin-kit": "^0.6"
     }
 }
