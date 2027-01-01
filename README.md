@@ -61,7 +61,7 @@ $zone->set('America/Sao_Paulo');
 echo Format::date('2026-10-12', DateStyle::Medium, 'UTC');
 ```
 
-`Translator::use()` picks the active catalog; `null` restores the source catalog. To translate by the system locale, call `Translator::use(\Pam\Native\useLocale()->value)` at boot. The plugin's `useLocale()` exposes the effective locale, catalog resolution, region, device value, `known`, `overridden` and `set()`. The core composable only exposes the system locale and has no `set()`.
+`Translator::use()` picks the active catalog; `null` restores the source catalog. To translate by the system locale, call `Translator::use(\Pam\Native\useLocale()->value)` at boot. The plugin's `useLocale()` exposes the effective locale, catalog resolution, region, device value, `known`, `overridden` and `set()`, like the core's `\Pam\Native\useLocale()`.
 
 <a id="platform-support"></a>
 ## <picture><img src=".github/assets/icons/grid.svg" width="22" height="22" alt=""></picture> Platform support

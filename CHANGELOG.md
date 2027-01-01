@@ -10,4 +10,5 @@
   core's classes do that the plugin does not yet (es and fr formatting, a
   `Format` that follows the active catalog's locale), that apps use the core
   until parity, and that installing the plugin makes the core's `I18n` resolve
-  to the plugin's `Translator`.
+  to the plugin's `Translator`. It also no longer says that the core's
+  `useLocale()` has no `set()`: it has.
