@@ -27,7 +27,11 @@ pam composer require pushinbr/pam-native-i18n
 pam doctor --fix
 ```
 
-Requires PHP 8.5 and PAM Native ^1.46. The Composer autoload registers `t()` on the generic helper hook of the extracted cores. On PAM 1.46 before the extraction, it installs an early alias for the translator that the built-in `t()` calls; for that reason, load `vendor/autoload.php` before registering catalogs.
+Requires PHP 8.5 and PAM Native ^1.46.
+
+> **Preview of the extraction.** PAM Native itself ships `Pam\Native\I18n\I18n` and `Pam\Native\Support\Format`, and they do more than this plugin does today: the core formats pt, en, es and fr, and its `Format` follows the active catalog's locale, while this plugin's `Format` knows pt and en and stays on pt-BR until `Format::useLocale()` is called. Apps use the core's [`Pam\Native\I18n`](https://pamphp.com/native/localization/) until this plugin reaches parity with it; only then does the core move here, behind a compatibility shim.
+
+No released PAM Native core has the helper registry this plugin targets, so when the plugin is installed, its Composer autoload makes the core's `Pam\Native\I18n\I18n` resolve to the plugin's `Translator`, and the built-in `t()` translates with the plugin's catalogs. Load `vendor/autoload.php` before registering catalogs. On a core with the registry, it registers `t()` there instead.
 
 <a id="quick-example"></a>
 ## <picture><img src=".github/assets/icons/code.svg" width="22" height="22" alt=""></picture> Quick example
@@ -88,7 +92,7 @@ Both composables share one device source and one preference subscription. The su
 <a id="compatibility"></a>
 ## <picture><img src=".github/assets/icons/layers.svg" width="22" height="22" alt=""></picture> Compatibility
 
-In the extracted core, `Pam\Native\I18n\I18n` is an alias of `Translator`; `Pam\Native\Support\{Format, DateStyle, RelativeTimeStyle}` are aliases of the plugin classes. A component's own `t()` methods keep precedence in templates.
+`Pam\Native\Support\{Format, DateStyle, RelativeTimeStyle}` stay the core's classes: this plugin's `Format` lives in `Pam\Native\I18n` and does not replace them. A component's own `t()` methods keep precedence in templates.
 
 <a id="tests"></a>
 ## <picture><img src=".github/assets/icons/flask.svg" width="22" height="22" alt=""></picture> Tests
@@ -104,6 +108,7 @@ Or, after installing compatible dependencies, `composer test`. The suite covers 
 <a id="docs"></a>
 ## <picture><img src=".github/assets/icons/book.svg" width="22" height="22" alt=""></picture> Docs
 
+- [Localization with the core's `I18n`](https://pamphp.com/native/localization/)
 - [PAM Native overview](https://pamphp.com/native/overview/)
 - [Release report (Portuguese)](RELATORIO.md)
 - [Report an issue](https://github.com/push-in/pam-native-i18n/issues)
